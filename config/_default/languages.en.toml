@@ -1,7 +1,12 @@
 disabled = false
-languageCode = "en"
-languageName = "English"
-weight = 1
+defaultContentLanguage = "en"
+
+[languages]
+  [languages.en]
+    locale = "en-US"
+    label = "English"
+    weight = 1
+
 title = "dopeamine.tech"
 
 [params]

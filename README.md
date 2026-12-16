@@ -1,10 +1,19 @@
 # Portfolio
 Github IO portfolio website hosted at [dopeamine.tech](https://dopeamine.tech)
 
+<<<<<<< Updated upstream
 ## Purpose
 I wanted a easy to maintain landing page for my self hosted application that would *always be up. 
 
 In addition it also gives me a place to post my thoughts, and post things like my .dot files, some bash scripts I use. 
+=======
+## pin submodule for blowfish or update hugo version in dockerfile
+
+# start server
+
+First time must include templates submodules for blowfish theme
+` git submodule update --init --recursive` 
+>>>>>>> Stashed changes
 
 ## Start Developing
 

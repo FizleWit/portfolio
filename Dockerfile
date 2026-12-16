@@ -1,5 +1,5 @@
 FROM debian:bookworm-slim
-ARG HUGO_VERSION=0.147.2
+ARG HUGO_VERSION=0.172.3
 
 RUN apt-get update && apt-get install -y \
     git \

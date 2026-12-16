@@ -21,6 +21,10 @@
 #  weight = 3
 
 [[main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 1
+[[main]]
   name = "Resume"
   pageRef = "resume"
   weight = 2
