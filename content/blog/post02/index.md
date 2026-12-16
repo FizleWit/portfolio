@@ -1,4 +1,11 @@
+---
+title: "Creating bootable Flash Drives"
+date: 2026-12-26
+draft: false
 
+tags: ["linux", "personal development", "projects"]
+
+---
 
  # Creating bootable Flash Drives
 
