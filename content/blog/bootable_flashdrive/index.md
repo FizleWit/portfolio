@@ -2,17 +2,29 @@
 title: "Creating bootable Flash Drives"
 date: 2026-12-26
 draft: false
-
+showHero: true
+heroStyle: "background"
 tags: ["linux", "personal development", "projects"]
 
 ---
+<style>
+img[src$="rust-shigure-ui-ferris.webp"] {
+  display: block;
+  width: 60%;
+  height: auto;
+  margin: 1.25rem auto;
+}
+</style>
+
 
  # Creating bootable Flash Drives
 
-I wanted to try out a new linux flavor over a weekend, so I went to my PC running Manjaro and ran a simple command looking for my favorite OS flasher BalenaEtcher
+I wanted to try out a new linux flavor over a weekend, so I went to my PC running Manjaro and ran a simple command looking for my favorite OS flasher [BalenaEtcher](https://etcher.io/).
 
 Not yet defeated I went to their website hoping for better results yet I was destraute. 
 I could only find zip downloads that I did not want to touch!
+
+**Note** if your reading this thinking I am dumb please read the In conclusion Section.
 
 Almost feeling defeated I desided how hard could it be to just do it myself? There as to be a native linux cli tool for packaging ISOs. 
 
@@ -26,7 +38,7 @@ Firstly identified the flash drive you to make bootable with:
 ```
 lsblk -o NAME,SIZE,MODEL,TRAN,FSUSED,FSSIZE
 ```
-It is worth noting I have an alias for this on my computer that adds the additional data but the standard `lsblk` command will due for this case.
+It is worth noting I have an alias for this on my computer that adds the additional data but the standard `lsblk` command will do for this case.
 
 Identify the drive you would be using. 
 
@@ -60,6 +72,10 @@ sudo mount -t ntfs3 -o ro,loop /mnt/bitlocker/dislocker-file /mnt/windows
 
 ISO7
 
+
+### In conclusion 
+
+I found out later reading the man page of pamac with `man pamac.conf` that all I had to do to add Third Party Packages was add the line `EnableAUR` to `/etc/pamac.conf` thus making this experience more of an opportunity to learn how to read. 
 ----
 
 sudo dislocker -r -V /dev/sdc3 -p -- /mnt/bitlocker  
