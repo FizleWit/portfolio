@@ -20,7 +20,9 @@ First time must include templates submodules for blowfish theme
 Some of the submodules this site use need to be installed if you want to use the container. Run the following command to install them. 
 
 ```
- git submodule update --init --recursive 
+cd themes/blowfish 
+git fetch 
+git checkout v3.13.0 (currently what I am using )
 ```
 
 Then you can start with 
