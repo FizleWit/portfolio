@@ -40,6 +40,8 @@ git submodule status
 At the moment the current versions are important:
 Hugo: 0.172.3 **see docker file**
 blowfish: v3.13.0 **git submodule**
+**NOTE TO SELF** update the `github/workflows/hugo.yaml` if updating hugo version 
+
 
 #### Start the development Environment
 
