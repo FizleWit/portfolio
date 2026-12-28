@@ -1,7 +1,12 @@
 disabled = false
-languageCode = "en"
-languageName = "English"
-weight = 1
+defaultContentLanguage = "en"
+
+[languages]
+  [languages.en]
+    locale = "en-US"
+    label = "English"
+    weight = 1
+
 title = "dopeamine.tech"
 
 [params]
@@ -18,8 +23,8 @@ name = "Amine Sabil"
 #email = "youremail@example.com"
 image = "img/PersonalFace.jpg"
 imageQuality = 96
-headline = "I'm only human"
-bio = "A little bit about you how does it go here right?"
+headline = "I click buttons really fast"
+bio = "I like to code and make things work. If it has a screen I am probably going to tinker with it."
 links = [
   #{ email = "mailto:hello@your_domain.com" },
   { link = "https://dopeamine.tech/" },

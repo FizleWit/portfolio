@@ -3,6 +3,7 @@
 # https://blowfish.page/docs/getting-started/
 
 theme = "blowfish" # UNCOMMENT THIS LINE
+title= "dopeamine.tech"
 baseURL = "https://dopeamine.tech/"
 defaultContentLanguage = "en"
 
@@ -37,6 +38,9 @@ enableEmoji = true
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
+
+[header]
+  layout = "basic"
 
 [related]
   threshold = 0
