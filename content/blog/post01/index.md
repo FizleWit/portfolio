@@ -1,8 +1,8 @@
 ---
 title: "BlogPost 01"
 date: 2025-12-31
-draft: false
-
+draft: true
+showHero: false
 tags: ["homelab", "personal development", "projects"]
 
 ---

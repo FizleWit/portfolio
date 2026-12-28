@@ -1,18 +1,64 @@
 # Portfolio
-Github IO portfolio website hosted at dopeamine.tech
+My personal portfolio website, hosted at [dopeamine.tech](https://dopeamine.tech) using GitHub Pages.
 
-# start server
+## Purpose
+I wanted an easy-to-maintain landing page for my self-hosted applications that would always be available.
 
-First time must include templates submodules for blowfish theme
-` git submodule update --init --recursive ` 
+In addition to serving as a landing page, it gives me a place to share my thoughts, publish projects, and showcase things like my .dot files and useful Bash scripts.
 
-## Docker Compose
+## Getting Started
 
-` docker compose build && docker compose up `
+####  Prerequisites
+This project uses Git submodules for some of its dependencies, including the Blowfish theme. Make sure you have Git and Docker Compose installed before getting started.
 
-this is also available in the `Taskfile.yaml` file via:
-` task build && task up ` 
+#### Clone the Repository
+Clone the repository and initialize its submodules:
 
-More info on Taskfile found here: `https://taskfile.dev/`
-Hugo static site generator: `https://gohugo.io/documentation/`
-Blowfish Theme: `https://blowfish.page/`
+```
+git clone --recurse-submodules git@github.com:FizleWit/portfolio.git
+cd cd portfolio
+```
+If you've already cloned the repository without initializing its submodules, run:
+```
+git submodule update --init --recursive
+```
+
+#### Setup the Theme 
+Navigate to the Blowfish theme directory and check out the version currently used by this project:
+
+```
+cd themes/blowfish
+git fetch
+git checkout v3.13.0
+```
+
+Verify the submodule has been correctly initialized with 
+```
+git submodule status
+```
+
+At the moment the current versions are important:
+Hugo: 0.172.3 **see docker file**
+blowfish: v3.13.0 **git submodule**
+
+#### Start the development Environment
+
+once everything prior has been setup start the development environment using Docker compose:
+```
+docker compose build && docker compose up
+```
+
+
+## Notes
+
+The site was built with Hugo static site generator: [gohugo.io](https://gohugo.io/)
+
+Then themed with Blowfish: [blowfish.pages](https://blowfish.page)
+
+
+## Design Inspiration
+
+A couple of websites whose designs inspired my site
+
+https://pmnxis.github.io/
+https://blastomussa.dev/
